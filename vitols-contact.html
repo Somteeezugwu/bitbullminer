@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitols About</title>
+    <link rel="icon" href="IMG/bt.png">
+    <script src="https://kit.fontawesome.com/00be39e3eb.js" crossorigin="anonymous"></script>
+    <style>
+        *,*::before,*::after{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        html{
+            box-sizing: inherit;
+            background-color: #020710;
+        }
+        .site-logo{
+            width: 9vw;
+        }
+        .header-container{
+            display: flex;
+            justify-content: space-between;
+            list-style-type: none;
+            background-color: #020710;
+            padding: 18px;
+        }
+        .nav-container{
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .nav-container li a{
+            text-decoration: none;
+            font-family: sans-serif;
+            color: #ddd;
+            text-transform: capitalize;
+            font-size: 15px;
+            font-weight: 550;
+            padding: 12px;
+        }
+        .nav-container .active{
+            border: 1px solid #ddd;
+            padding: 8px 25px 8px 25px;
+            border-radius: 15px;
+            transition: 2s, ease-in, 1s;
+        }
+        .nav-container .active:hover{
+            background-color: #ddd;
+            color: #020710;
+        }
+        .header-container a:hover{
+            color: #3a35d2;
+        }
+        .container{
+            /* border: 1px solid red; */
+            text-align: center;
+            margin-top: 4rem;
+        }
+        h4{
+            font-family: sans-serif;
+            color: aqua;
+            text-transform: uppercase;
+            font-size: 18px;
+        }
+        h1{
+            font-family: sans-serif;
+            font-size: 38px;
+            color: #fff;
+            margin-top: 1rem;
+        }
+        p{
+            color: #ddd;
+            font-family: sans-serif;
+            /* margin-top: 1rem; */
+            /* border: 1px solid red; */
+            padding: 15px;
+        }
+        .social-media-handle-container{
+            background-color: #1A1C2C;
+            font-family: sans-serif;
+            width: 85vw;
+            height: 48vh;
+            margin: 28px auto;
+            padding: 2.5rem;
+            line-height: 3rem;
+            border-radius: 8px;
+            /* color: #ddd; */
+        }
+        .fas{
+            color: aqua;
+        }
+        span{
+            color: #ccc;
+            margin-left: 1rem;
+            cursor: pointer;
+        }
+        h3{
+            color: #3a35d2;
+            font-size: 20px;
+        }
+        .footer-container{
+            display: flex;
+            gap: 8rem;
+            height: 45vh;
+            align-items: center;
+            margin-top: 9rem;
+            background: linear-gradient(to right,#1A1C2C,#010216);
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+        }
+        .footer-ul-container{
+            list-style-type: none;
+            padding: 8px;
+        }
+        .footer-container a{
+            text-decoration: none;
+            color: #fff;
+            font-family: sans-serif;
+            line-height: 40px;
+            font-weight: 550;
+        }
+        .footer-logo-img{
+            width: 12vw;
+        }
+        .bottom-footer-container{
+            display: flex;
+            justify-content: space-between;
+            background: linear-gradient(to right,#1A1C2C,#010216);
+        }
+        .bottom-ul-container{
+            display: flex;
+            gap: 6rem;
+            padding: 1rem;
+            list-style-type: none;
+            align-items: center;
+        }
+        .bottom-ul-container a{
+            text-decoration: none;
+            color: #fff;
+            font-family: sans-serif;
+        }
+        #country-names{
+            outline: none;
+            border: 0;
+            left: 12px;
+            bottom: 23px;
+            position: absolute;
+            position: fixed;
+            padding: 10px;
+            font-family: sans-serif;
+            background-color: red;
+            color: #ddd;
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <header class="header-container">
+        <div class="logo-container">
+            <a href="#"><img src="IMG/logo-light.png" alt="vitols-logo" class="site-logo"></a>
+        </div>
+        <nav class="nav-container">
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols.html#">home</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-about.html#">about</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-services.html">services</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-plans.html#">plans</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-blog.html">blog</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-contact.html">contact</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20in.html#">login</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#">register</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#" class="active">get started</a></li>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h4>get in touch</h4>
+        <h1>Contact information</h1>
+        <p>We work daily to become better, and we are ready to share the best <br> practices.</p>
+    </section>
+
+    <section class="social-media-handle-container">
+        <h3>Contact information</h3>
+        <i class="fas fa-map-marked"></i><span>Havelock road, hastings, East Sussex, UK.</span><br>
+        <i class="fas fa-envelope"></i><span>Support@Vitolsllc.de</span><br>
+        <i class="fas fa-whatsapp"></i><span>Whatsapp Support</span><br>
+        <i class="fas fa-telegram"></i><span>Telegram Support</span><br>
+    </section>
+
+    <!-- <section class="container">
+        <h4>locations</h4>
+        <h1>We are global growing <br> company</h1>
+        <p>We operate in various countries around the world providing <br>
+         financial stability for all our clients.</p>
+    </section> -->
+
+    <footer class="main-footer-container">
+        <section class="footer-container">
+        <div>
+            <img src="IMG/logo-light.png" alt="" class="footer-logo-img">
+            <p>We took a look at the typical inestor journey and knew <br>somthing had to change. We are
+            creating a paradigm <br> shift by providing investors access to investments <br>previously available
+            to the elites.
+            </p>
+        </div>    
+            <ul class="footer-ul-container">
+                <h4 class="vitols-footer-sub-header">company</h4>
+                <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-about.html#">About</a></li>
+                <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-services.html">Services</a></li>
+                <li><a href="#">Plans</a></li>
+            </ul>
+            <ul class="footer-ul-container">
+                <h4 class="vitols-footer-sub-header">Resource</h4>
+                <li><a href="#">Real estate</a></li>
+                <li><a href="#">Shares</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+            <ul class="footer-ul-container">
+                <h4 class="vitols-footer-sub-header">information</h4>
+                <li><a href="#">Certificate</a></li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Terms & conditions</a></li>
+            </ul>
+        </section>
+
+        <section class="bottom-footer-container">
+            <p>Copyright&copy;2025 Vitols. All rights reserved</p>
+            <ul class="bottom-ul-container">
+                <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-contact.html">Contact</a></li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Terms & conditions</a></li>
+            </ul>
+        </section>
+    </footer>
+
+    <section>
+        <select name="countries" id="country-names">
+            <option value="">Select Language</option>
+            <option value="">Nigeria</option>
+            <option value="">USA</option>
+            <option value="">Germany</option>
+            <option value="">UK</option>
+            <option value="">Russia</option>
+            <option value="">Moldova</option>
+            <option value="">Argentina</option>
+            <option value="">Brasil</option>
+            <option value="">Colombia</option>
+            <option value="">Manchester(UK)</option>
+            <option value="">Spain</option>
+            <option value="">catalan</option>
+            <option value="">Bulgaria</option>
+            <option value="">Croatia</option>
+            <option value="">Poland</option>
+            <option value="">Holland</option>
+        </select>
+    </section>
+</body>
+</html>

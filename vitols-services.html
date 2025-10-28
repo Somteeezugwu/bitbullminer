@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitols-services</title>
+    <link rel="icon" href="IMG/bt.png">
+    <style>
+        *,*::before,*::after{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        html{
+            box-sizing: inherit;
+            background-color: #020710;
+        }
+        .site-logo{
+            width: 9vw;
+        }
+        .header-container{
+            display: flex;
+            justify-content: space-between;
+            list-style-type: none;
+            background-color: #020710;
+            padding: 18px;
+        }
+        .nav-container{
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .nav-container li a{
+            text-decoration: none;
+            font-family: sans-serif;
+            color: #ddd;
+            text-transform: capitalize;
+            font-size: 15px;
+            font-weight: 550;
+            padding: 12px;
+        }
+        .nav-container .active{
+            border: 1px solid #ddd;
+            padding: 8px 25px 8px 25px;
+            border-radius: 15px;
+            transition: 2s, ease-in, 1s;
+        }
+        .nav-container .active:hover{
+            background-color: #ddd;
+            color: #020710;
+        }
+        .header-container a:hover{
+            color: #3a35d2;
+        }
+        .services{
+            text-align: center;
+            margin-top: 4rem;
+            /* border: 1px solid red; */
+        }
+        h4{
+            color: #6Ec1E4;
+            font-family: sans-serif;
+            font-size: 1.5rem;
+        }
+        h1{
+            font-family: sans-serif;
+            font-size: 3rem;
+            color: #ddd;
+            line-height: 5rem;
+        }
+        .text{
+            font-family: sans-serif;
+            color: #B6BDC5;
+        }
+        .content-container{
+            /* border: 1px solid red; */
+            width: 28vw;
+            height: 80vh;
+            padding: 3.5rem;
+            background-color: #1A1C2C;
+            line-height: 1.6rem;
+            border-radius: 35px;
+        }
+        .img{
+            width: 20vw;
+            height: 30vh;
+            border: 4px solid #B6BDC5;
+            cursor: pointer;
+        }
+        .context{
+            color: #ddd;
+            font-family: sans-serif;
+            margin-top: 1rem;
+        }
+        .title{
+            color: #fff;
+            font-family: sans-serif;
+            margin-top: 1rem;
+        }
+        .card-container{
+            display: flex;
+            justify-content: space-around;
+            /* border: 1px solid red; */
+            margin-top: 3rem;
+            padding: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header class="header-container">
+        <div class="logo-container">
+            <a href="#"><img src="IMG/logo-light.png" alt="vitols-logo" class="site-logo"></a>
+        </div>
+        <nav class="nav-container">
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols.html#">home</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-about.html#">about</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-services.html">services</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-plans.html#">plans</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-blog.html">blog</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-contact.html">contact</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20in.html#">login</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#">register</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#" class="active">get started</a></li>
+        </nav>
+    </header>
+
+    <section class="services">
+        <h4>our services</h4>
+        <h1>Services we offer</h1>
+        <p class="text">Creating opportunities for traders around the world.</p>
+    </section>
+
+   <article class="card-container">
+    <section>
+        <div class="content-container">
+            <img src="IMG/estate.jpg" alt="" class="img">
+            <h2 class="title">Real-estate</h2>
+            <p class="context">
+            Real estate is a $217 trillion dollar market making up almost 60% of all global
+            wealth. it's the largest source of wealth, yet it's illiquid for 99% of the world today. in the
+            past, you only had access to real estate if you were rich.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="content-container">
+            <img src="IMG/oil.jpg" alt="" class="img">
+            <h2 class="title">Oil and gas</h2>
+            <p class="context">
+            Surprising as it might be, anyone can invest in the oil and gas market to make a profit.
+            indeed, the development of online trading platforms has allowed individuals to use their savings
+            to speculate on rising or falling oil prices.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="content-container">
+            <img src="IMG/crypto.jpg" alt="" class="img">
+            <h2 class="title">Crypto and forex</h2>
+            <p class="context">
+            Bitcoin or cryptocurrency minig is the process of creating new bitcoin by solving a computational
+            maths puzzle. Bitcoin minig is very neccessary to maintain the ledger of transaction upon which
+            bitcoin is based.
+            </p>
+        </div>
+    </section>
+   </article> 
+
+   <article class="card-container">
+    <section>
+        <div class="content-container">
+            <img src="IMG/agric.jpg" alt="" class="img">
+            <h2 class="title">Agriculture</h2>
+            <p class="context">
+            Real estate is a $217 trillion dollar market making up almost 60% of all global
+            wealth. it's the largest source of wealth, yet it's illiquid for 99% of the world today. in the
+            past, you only had access to real estate if you were rich.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="content-container">
+            <img src="IMG/gold.jpg" alt="" class="img">
+            <h2 class="title">Gold</h2>
+            <p class="context">
+            Surprising as it might be, anyone can invest in the oil and gas market to make a profit.
+            indeed, the development of online trading platforms has allowed individuals to use their savings
+            to speculate on rising or falling oil prices.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="content-container">
+            <img src="IMG/cannabis.jpg" alt="" class="img">
+            <h2 class="title">Medical Cannabis</h2>
+            <p class="context">
+            For many years we have been working conscientiously and with the most diverse technologies and
+            means. We have also completed numerous investmets across multiple verticals and sectors in the
+            medical cannabis industry.
+            </p>
+        </div>
+    </section>
+   </article> 
+</body>
+</html>

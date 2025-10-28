@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitols-sign in</title>
+    <link rel="icon" href="IMG/bt.png">
+    <style>
+        *,*::before,*::after{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        html{
+            box-sizing: inherit;
+            background-color: #020710;
+        }
+        form{
+            /* border: 1px solid red; */
+            background-color: #ddd;
+            width: 40vw;
+            height: 84vh;
+            margin: 50px auto;
+            border-radius: 8px;
+            padding: 3rem;
+            line-height: 2rem;
+        }
+        .vitols-logo{
+            width: 12vw;
+            margin-top: 0.2rem;
+        }
+        .form-logo-container{
+            text-align: center;
+            font-family: sans-serif;
+        }
+        label{
+            font-family: sans-serif;
+            text-transform: capitalize;
+            color: #020710;
+            font-weight: 650;
+            font-size: 15px;
+        }
+        .input{
+            width: 33vw;
+            height: 6vh;
+            padding: 22px;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+        }
+        .reminder-container{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+        .sign-in-btn{
+            display: block;
+            margin-top: 1rem;
+            text-decoration: none;
+            text-align: center;
+            font-family: sans-serif;
+            text-transform: capitalize;
+            background-color: #3a35de;
+            color: #fff;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 8px;
+        }
+        .forgot-passwrd-btn{
+            text-decoration: none;
+            color: #020710;
+            text-transform: capitalize;
+        }
+        p{
+            font-family: sans-serif;
+            color: #020710;
+        }
+        .sign-up-btn{
+            text-decoration: none;
+            font-family: sans-serif;
+            color: #3a35de;
+            font-weight: 550;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div class="form-logo-container">
+            <img src="IMG/logo-light.png" alt="vitols-logo" class="vitols-logo">
+            <h4>Sign up your account</h4>
+        </div>
+        <label for="email">email</label><br>
+        <input type="email" placeholder="Enter email" class="input"><br>
+        <label for="password">password</label><br>
+        <input type="password" class="input">
+        <div class="reminder-container">
+            <div>
+          <input type="checkbox" class="checkbox">
+          <label for="remember">Remember my preference</label>
+            </div>
+          <p><a href="#" class="forgot-passwrd-btn">forgot password</a></p>
+        </div>
+        <a href="#" class="sign-in-btn">sign me in</a>
+        <p>Don't have an account? <a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#" class="sign-up-btn">sign up</a></p>
+    </form>
+</body>
+</html>

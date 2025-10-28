@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitols About</title>
+    <link rel="icon" href="IMG/bt.png">
+    <style>
+        *,*::before,*::after{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        html{
+            box-sizing: inherit;
+            background-color: #020710;
+        }
+        .site-logo{
+            width: 9vw;
+        }
+        .header-container{
+            display: flex;
+            justify-content: space-between;
+            list-style-type: none;
+            background-color: #020710;
+            padding: 18px;
+        }
+        .nav-container{
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .nav-container li a{
+            text-decoration: none;
+            font-family: sans-serif;
+            color: #ddd;
+            text-transform: capitalize;
+            font-size: 15px;
+            font-weight: 550;
+            padding: 12px;
+        }
+        .nav-container .active{
+            border: 1px solid #ddd;
+            padding: 8px 25px 8px 25px;
+            border-radius: 15px;
+            transition: 2s, ease-in, 1s;
+        }
+        .nav-container .active:hover{
+            background-color: #ddd;
+            color: #020710;
+        }
+        .header-container a:hover{
+            color: #3a35d2;
+        }
+        h4{
+            color: #61cE70;
+            font-family: sans-serif;
+            font-weight: 550;
+            font-size: 20px;
+            text-transform: uppercase;
+        }
+        h1{
+            color: #fff;
+            font-family: sans-serif;
+            font-weight: 600;
+            font-size: 35px;
+            margin-top: 1rem;
+        }
+        p{
+            font-family: sans-serif;
+            color: #ddd;
+            margin-top: 1rem;
+        }
+        .about-container{
+            /* border: 1px solid red; */
+            text-align: center;
+            width: 95vw;
+            margin: 0 auto;
+            padding: 4.5rem;
+            line-height: 2rem;
+            letter-spacing: 1px;
+        }
+        .mission-container{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 2rem;
+            padding: 8px;
+        }
+        .context{
+            line-height: 30px;
+        }
+        .logo-img{
+            width: 6vw;
+        }
+        .card{
+            /* border: 1px solid red; */
+            width: 26vw;
+            background-color: #1A1C2C;
+            padding: 28px;
+            line-height: 1.5rem;
+            border-radius: 20px;
+            letter-spacing: 1px;
+        }
+        .card-container{
+            display: flex;
+            justify-content: space-around;
+            margin: 5rem;
+        }
+        .text{
+            font-size: 23px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header-container">
+        <div class="logo-container">
+            <a href="#"><img src="IMG/logo-light.png" alt="vitols-logo" class="site-logo"></a>
+        </div>
+        <nav class="nav-container">
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols.html#">home</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-about.html#">about</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-services.html">services</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-plans.html#">plans</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-blog.html">blog</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-contact.html">contact</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20in.html#">login</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#">register</a></li>
+            <li><a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20up.html#" class="active">get started</a></li>
+        </nav>
+    </header>
+
+    <section class="about-container">
+        <h4>our story</h4>
+        <h1>About our company</h1>
+        <p>Vitols has provided asset management and financial planning services to families, individuals, 
+            institutions and businesses. Clients choose Vitols for its integrity, consistency and proven 
+            record of success in the financial industry. It is our objective to provide professionals and 
+            experts who provide an unparalleled level of quality advice to every one of our clients. In 
+            addition to our modern approach to portfolio construction, we offer a level of personalized 
+            service and open communication not found at larger organizations. Through tailored portfolio 
+            management, we help high net-worth individuals and institutions around the world reach their 
+            long-term financial goals. As a client of Vitols, you will benefit from a comprehensive, 
+            personalized financial plan helping you confidently save, spend and invest. Our strategies and 
+            plans are tailored to your financial needs. In addition, we can help with financial planning, 
+            budgeting, cash-flow analysis, estate and tax planning, and strategies for maximizing Social 
+            Security benefits. Beyond investing and financial planning, we want to help make you a more 
+            comfortable, disciplined and informed investor. That's why we will help you understand what's 
+            going on in your account.
+        </p>
+    </section>
+
+    <section class="mission-container">
+
+        <div>
+        <h4>our mission</h4>
+        <h1>We are helping people <br> to get a success.</h1>
+        </div>
+
+        <div>
+            <p class="context">
+                Our mission is to spread the benefits of cryptocurrency trade <br> as wide as we can. We hope to 
+                make everyone a beneficiary of <br> our in depth knowledge of cryptocurrency by standing in <br> between
+                 to help our investor get the best out of it. You do not <br> need any knowledge of how 
+                 cryptocurrency works before you <br> can start investing because we are here to trade for you. 
+                 Relax <br> and let your money work for you.
+            </p>
+        </div>
+    </section>
+
+    <section class="card-container">
+        <div class="card">
+            <img src="IMG/cash-back.png" alt="cash-back-logo" class="logo-img">
+            <h1 class="text">We are commited</h1>
+            <p>Goal-Driven and Focused Our <br>mission is the pursuit and delivery of <br> value, both for 
+            shareholders and <br> clients. We pursue growth by relying <br>on our strenths in select area of
+            <br> 
+            activity.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="IMG/rating.png" alt="protection-logo" class="logo-img">
+            <h1 class="text">We are here for you</h1>
+            <p>
+            We're here to help by phone, email, <br>live chat, and at our branches across <br>the US. Our team
+            of reliable, client <br> support specialists can help  with <br> questions regarding your account.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="IMG/protection.png" alt="security-logo" class="logo-img">
+            <h1 class="text">unparalleled experience</h1>
+            <p>
+            Vitols team of experienced wealth <br>managers has been helping people <br> all over the world reach
+            clarity and <br>confidence about their financial <br> future for over twenty years.
+            </p>
+        </div>
+    </section>
+</body>
+</html>

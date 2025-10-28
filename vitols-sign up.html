@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitols-sign up</title>
+    <link rel="icon" href="IMG/bt.png">
+    <!-- <link rel="stylesheet" href="sign-up-Queries.css"> -->
+    <style>
+        html{
+            box-sizing: border-box;
+            background-color: #020710;
+        }
+          *,*::before,*::after{
+            box-sizing: inherit;
+            padding: 0;
+            margin: 0;
+        }
+       
+        form{
+            /* border: 1px solid red; */
+            background-color: #ddd;
+            /* width: 40vw; */
+            height: 122vh;
+            border-radius: 8px;
+            padding: 3rem;
+            line-height: 2rem;
+        }
+        .vitols-logo{
+            width: 12vw;
+            margin-top: 0.2rem;
+        }
+        .form-logo-container{
+            text-align: center;
+            font-family: sans-serif;
+        }
+        label{
+            font-family: sans-serif;
+            text-transform: capitalize;
+            color: #020710;
+            font-weight: 650;
+            font-size: 15px;
+        }
+        input{
+            width: 100%;
+            height: 6vh;
+            padding: 22px;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+        }
+        #country-selector-container{
+            width: 100%;
+            height: 8vh;
+            border-radius: 8px;
+            border: 0;
+            outline: none;
+            /* padding: 22px; */
+            /* background-color: #020710; */
+            /* color: #ddd; */
+        }
+        .sign-up-btn{
+            /* border: 1px solid red; */
+            display: block;
+            margin-top: 2rem;
+            text-decoration: none;
+            text-align: center;
+            font-family: sans-serif;
+            text-transform: capitalize;
+            background-color: #3a35de;
+            color: #fff;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 8px;
+        }
+        p{
+            font-family: sans-serif;
+            color: #020710;
+        }
+        .sign-in-btn{
+            text-decoration: none;
+            font-weight: 550;
+        }
+
+        /* Break Point for the deskop screen */
+        @media(min-width:640px){
+        .form-container{
+         width: 640px;
+         margin: 0 auto;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+    <form action="">
+        <div class="form-logo-container">
+        <img src="IMG/logo-light.png" alt="vitols-logo" class="vitols-logo">
+        <h4>Sign up your account</h4>
+        </div>
+        <label for="first-name">first name</label><br>
+        <input type="text" placeholder="Enter first name"><br>
+        <label for="last-name">last name</label><br>
+        <input type="text" placeholder="Enter last name"><br>
+        <label for="username">username</label><br>
+        <input type="text" placeholder="Enter username"><br>
+        <label for="email">email</label><br>
+        <input type="email" placeholder="Enter email"><br>
+        <label for="country">country</label><br>
+
+        <select name="Choose country" id="country-selector-container">
+            <option value="Choose country">Choose country</option>
+            <option value="Aruba">Aruba</option>
+            <option value="Afghanistan">Afghanistan</option>
+            <option value="Angola">Angola</option>
+            <option value="Anguilla">Anguilla</option>
+            <option value="Aland Island">Aland Island</option>
+            <option value="Albania">Albania</option>
+            <option value="Andora">Andora</option>
+            <option value="United Arab Emirates">United Arab Emirates</option>
+            <option value="Argentina">Argentina</option>
+            <option value="Armenia">Armenia</option>
+            <option value="American samoa">American Samoa</option>
+            <option value="Antarctica">Antarctica</option>
+            <option value="France">France</option>
+            <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+            <option value="Australia">Australia</option>
+            <option value="Austra">Austria</option>
+            <option value="Azerbaijan">Azerbaijan</option>
+            <option value="Burundi">Burundi</option>
+            <option value="Belgium">Belgium</option><br>
+        </select><br>
+        
+        <label for="password">password</label><br>
+        <input type="password"><br>
+        <a href="#" class="sign-up-btn">Sign me up</a><br>
+        <p>Already have an account? <a href="file:///C:/Users/Medrino/Desktop/vitols/vitols-sign%20in.html#" class="sign-in-btn">Sign in</a></p>  
+    </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,495 @@
+@media (max-width:1025px) {
+    .nav-container{
+        display: none;
+    }
+    .menu-bar{
+    display: block;
+}
+    .header-container{
+        background-color: #000;
+        width: 100%;
+        margin: 0;
+    }
+    .section-container{
+        display: block;
+        padding: 0;
+        /* border: 1px solid red; */
+    }
+    .section-text{
+        /* border: 1px solid red; */
+        /* padding: 3rem; */
+        width: 50vw;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .get-started a{
+        text-align: center;
+        display: block;
+        padding: 14px 2px 14px 2px;
+        width: 30vw;
+        height: 8vh;
+        align-items: baseline;
+        margin: 15px auto;
+    }
+    .img-container{
+        /* border: 1px solid red; */
+        width: 25vw;
+        margin: 25px auto;
+    }
+    .site-logo{
+        width: 20vw;
+        /* margin: 0 auto; */
+        /* border: 1px solid red; */
+    }
+    h4{
+        font-size: 18px;
+    }
+    h1{
+        color: #fff;
+        font-family: Raleway, sans-serif;
+        font-weight: 600;
+        font-size: 43px;
+        line-height: 3rem;
+        margin-top: 1.5rem;
+    }
+    p{
+        color: #848296;
+        font-size: 15px;
+        font-family: sans-serif;
+        line-height: 25px;
+        margin-top: 1.5rem;
+    }
+    .section-img img{
+        width: 35vw;
+        position: relative;
+    }
+    .img-holder{
+        width: 40vw;
+        margin: 50px auto;
+    }
+    .section-img .ogrvmg{
+        position: absolute;
+        top: 690px;
+        left: 48%;
+        transform: translate(-50% ,-50%);
+    }
+    .card-container{
+        display: block;
+        width: 90vw;
+        /* border: 1px solid red; */
+    }
+    .card-container .card{
+        width: 90vw;
+        margin: 0 auto;
+        margin-top: 2rem;
+        /* border: 1px solid red; */
+    }
+    .get-started a{
+        display: block;
+        width: 35vw;
+        border-radius: 30px;
+        font-size: 25px;
+    }
+    .secured-container{
+        display: block;
+    }
+    .Bit-container{
+        /* border: 1px solid red; */
+        width: 50vw;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .BT-img{
+        /* border: 1px solid red; */
+        width: 40vw;
+        margin: 20px auto;
+    }
+    .engagement{
+        gap: 8px;
+    }
+    .biz-container-wrapper{
+        display: block;
+        margin-top: 0.5rem;
+    }
+    .biz-content{
+        /* border: 1px solid red; */
+        width: 60vw;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .card-img{
+        /* border: 1px solid red; */
+        width: 12vw;
+        height: 8vh;
+    }
+    .text-card-container-wrapper{
+        width: 80vw;
+        margin: 5rem auto;
+        /* text-align: center; */
+        /* border: 1px solid red; */
+    }
+    .text-card{
+        width: 65vw;
+        height: 30vh;
+        margin: 0 auto;
+        margin-top: 4rem;
+        align-content: center;
+        /* border: 1px solid red; */
+    }
+    .package-card-container{
+        display: block;
+        /* border: 1px solid red; */
+        width: 90vw;
+        margin: 5rem auto;
+    }
+    .cana-container{
+        width: 60vw;
+        margin: 0 auto;
+        margin-top: 3rem;
+    }
+    .testimonial{
+        /* border: 1px solid red; */
+        width: 80vw;
+    }
+    .customer-details-container{
+        display: block;
+        /* border: 1px solid red; */
+        width: 85vw;
+        margin: 4rem auto;
+    }
+    .customer{
+        width: 8vw;
+        height: 10vh;
+        border-radius: 50px;
+        margin-top: 3rem;
+    }
+    .video-container{
+        text-align: center;
+        width: 90vw;
+        margin-top: 5rem;
+        padding: 3rem 7rem 3rem 7rem;
+    }
+    .video-btn{
+        color: #fff;
+        padding: 18px 16px 18px 16px;
+        width: 30vw;
+        margin: 0 auto;
+        margin-top: 2rem;
+        font-size: 18px;
+    }
+    .main-footer-container{
+        background: linear-gradient(to right,#1A1C2C,#010216);
+        margin-top: 5rem;
+    }
+    .footer-container{
+        display: block;
+        height: 700px;
+        padding: 2rem;
+        /* border: 1px solid red; */
+    }
+    .bottom-footer-container{
+        display: block;
+    }
+    .copyright{
+        text-align: center;
+    }
+    .bottom-ul-container{
+        display: flex;
+        gap: 8px;
+        width: 45vw;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width:768px){
+    .menu-bar{
+    display: block;
+}
+    .engagement{
+        gap: 2px;
+    }
+    .engagement p::first-line{
+        font-size: 2.5rem;
+        line-height: 2rem;
+        font-weight: 600;
+    }
+    .img-container .breally{
+        /* border: 1px solid red; */
+        width: 8vw;
+
+    }
+    .acume{
+        width: 8vw;
+        height: 2vh;
+    }
+    .img-container{
+        /* border: 1px solid red; */
+        padding: 1rem;
+        gap: 1.5rem;
+    }
+    .section-img img{
+        width: 35vw;
+        position: relative;
+    }
+    .img-holder{
+        width: 40vw;
+        margin: 50px auto;
+    }
+    .card-container{
+        /* border: 1px solid red; */
+        width: 95vw;
+    }
+    .card-container .card{
+        width: 95vw;
+    }
+    .section-img .ogrvmg{
+        position: absolute;
+        top: 730px;
+        left: 48%;
+        transform: translate(-50% ,-50%);
+    }
+    .text-card-container-wrapper{
+        /* border: 1px solid red; */
+        padding: 0.5rem;
+    }
+    .text-card{
+        display: block;
+        margin-top: 2rem;
+        width: 57vw;
+        /* line-height: 6rem; */
+    }
+    .card-img{
+        width: 6vw;
+        height: 7vh;
+    }
+    .customer{
+        width: 7vw;
+        height: 8vh;
+        border-radius: 50px;
+    }
+    .video-container{
+        width: 73vw;
+        padding: 1rem 5rem 1rem 6rem;
+    }
+    .get-started a{
+        text-align: center;
+        display: block;
+        padding: 14px 2px 14px 2px;
+        width: 35vw;
+        height: 8vh;
+        align-items: baseline;
+        margin: 15px auto;
+    }
+}
+
+@media (max-width:576px){
+    .section-container{
+        width: 85vw;
+        margin-top: 5rem;
+        /* padding: 1rem; */
+    }
+    .section-text{
+        /* border: 1px solid red; */
+        width: 85vw;
+    }
+    .section-img img{
+        width: 65vw;
+        position: relative;
+    }
+    .img-holder{
+        width: 65vw;
+        margin: 60px auto;
+        /* border: 1px solid red; */
+    }
+    .BT-img {
+        width: 60vw;
+        margin-right: 9rem;
+        /* margin-top: 4rem; */
+        /* border: 1px solid red; */
+    }
+    .BT-img img{
+        width: 65vw;
+        /* border: 1px solid red; */
+    }
+    .section-img .ogrvmg{
+        position: absolute;
+        top: 700px;
+        left: 46%;
+        transform: translate(-50% ,-50%);
+    }
+    .engagement{
+        display: block;
+        margin-top: 2rem;
+        /* border: 1px solid red; */
+    }
+    .engagement p::first-line{
+        font-size: 3rem;
+        line-height: 2rem;
+        font-weight: 600;
+    }
+    .Bit-container{
+        /* border: 1px solid red; */
+        width: 95vw;
+    }
+    .cana-container{
+        width: 60vw;
+        margin-top: 3rem;
+    }
+    .customer{
+        width: 8vw;
+        height: 7vh;
+        align-items: baseline;
+        border-radius: 50px;
+    }
+    .customer-data{
+        align-items: center;
+    }
+    .video-container{
+        width: 90vw;
+        padding: 1rem 1rem 1rem 1rem;
+    }
+    .video-btn{
+        width: 30vw;
+        padding: 12px 10px 12px 10px;
+    }
+    .customer-details-container{
+        /* border: 1px solid red; */
+        width: 90vw;
+    }
+    .bottom-ul-container{
+        gap: 12px;
+        width: 60vw;
+    }
+}
+
+/* @media (max-width:386px)*/ 
+@media (max-width:468px){ 
+    .section-container{
+        width: 85vw;
+        margin-top: 4rem;
+        padding: 1rem;
+    }
+    .section-text{
+        width: 80vw;
+    }
+    h4{
+        font-size: 18px;
+    }
+    h1{
+        font-size: 30px;
+        line-height: 2rem;
+        margin-top: 1rem;
+    }
+    p{
+        font-size: 17px;
+        line-height: 20px;
+        margin-top: 1rem;
+    }
+    .get-started a{
+        text-align: center;
+        display: block;
+        padding: 14px 2px 14px 2px;
+        width: 40vw;
+        height: 7vh;
+        align-items: baseline;
+        margin: 15px auto;
+    }
+    .section-img img{
+        width: 65vw;
+        position: relative;
+        /* border: 1px solid red; */
+    }
+    .img-container{
+        /* border: 1px solid red; */
+        width: 35vw;
+    }
+    .img-holder{
+        width: 60vw;
+        margin: 50px auto;
+        /* border: 1px solid red; */
+    }
+    .section-img .ogrvmg{
+        position: absolute;
+        top: 650px;
+        left: 50%;
+        transform: translate(-50% ,-50%);
+    }
+    .card-container{
+        /* padding: 0.5rem; */
+        /* margin: 1.3rem; */
+        width: 90vw;
+    }
+    .card-container .card{
+        width: 90vw;
+        /* border: 1px solid red; */
+    }
+    .secured-container{
+        margin-top: 4rem;
+        padding: 3rem;
+    }
+    .Bit-container{
+        /* border: 1px solid red; */
+        width: 75vw;
+    }
+    .BT-img{
+        /* border: 1px solid red; */
+        width: 80vw;
+    }
+    .engagement{
+        display: block;
+        /* gap: 1rem; */
+    }
+    .text-card-container-wrapper{
+        width: 95vw;
+        margin: 3rem auto;
+        text-align: center;
+        /* border: 1px solid red; */
+    }
+    .text-card{
+        width: 85vw;
+    }
+    .card-img{
+        /* border: 1px solid red; */
+        width: 8vw;
+        height: 6vh;
+    }
+
+    .biz-content{
+        /* border: 1px solid red; */
+        width:90vw;
+    }
+    .package-card-container{
+        /* border: 1px solid green; */
+        width: 85vw;
+    }
+    .cana-container{
+        /* border: 1px solid red; */
+        width: 85vw;
+        height: 80vh;
+        padding: 5px;
+    }
+    .ol-container{
+        /* border: 1px solid red; */
+        padding: 2rem;
+        height: 50vh;
+        line-height: 3rem;
+    }
+    .testimonial{
+        /* border: 1px solid red; */
+        width: 95vw;
+        /* margin: 2rem auto */
+    }
+    .customer-details-container{
+        /* border: 1px solid red; */
+        width: 85vw;
+    }
+    .customer{
+        width: 11vw;
+        height: 8vh;
+    }
+    .bottom-ul-container{
+        /* border: 1px solid red; */
+        gap: 30px;
+        width: 95vw;
+    }
+}
